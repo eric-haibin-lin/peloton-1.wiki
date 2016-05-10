@@ -1,3 +1,3 @@
-This is a temporary page for MemSQL Wikipedia. 
+This is a temporary wiki page on MemSQL for the dbdb.io project. 
 
 
